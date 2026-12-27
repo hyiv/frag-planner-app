@@ -1,0 +1,14 @@
+name: Bug report
+description: Something in FRAGO does not work
+labels: [bug]
+body:
+  - type: textarea
+    attributes: { label: What happened?, description: What did you do, and what did FRAGO do? }
+    validations: { required: true }
+  - type: input
+    attributes: { label: FRAGO version, placeholder: 0.1.94 }
+    validations: { required: true }
+  - type: input
+    attributes: { label: Map and server or mission }
+  - type: textarea
+    attributes: { label: Screenshot, description: Drag a picture in here if you have one }

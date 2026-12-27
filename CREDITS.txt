@@ -1,0 +1,28 @@
+FRAGO credits
+
+FRAGO is a fan project. It is not made, approved or supported by Eagle Dynamics. DCS World is a trademark of its owner.
+
+3D model
+  F-15E model by RaduCarstean, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), changed for use in FRAGO
+
+Maps and imagery
+  Satellite: Esri, Maxar, Earthstar Geographics, GIS User Community
+  Topographic: OpenTopoMap (CC BY-SA), SRTM
+  Streets and houses: (c) OpenStreetMap contributors, ODbL (https://www.openstreetmap.org/copyright), served by OpenFreeMap
+  Sea: Esri, GEBCO, NOAA
+  DCS F10 map tiles: DCS World (Eagle Dynamics) via DCS Olympus
+  Terrain heights: Mapzen / AWS Terrain Tiles and their sources
+
+Data
+  Place names: GeoNames, CC BY 4.0
+  Airports and navaids: OurAirports, public domain
+  Land and borders: Natural Earth, public domain
+  Weather: Open-Meteo (CC BY 4.0), aviationweather.gov
+  Aircraft texts and pictures: Wikipedia and Wikimedia Commons authors, CC BY-SA, opened from their pages
+  Airspace (developer mode only): openAIP, CC BY-NC 4.0
+
+Fonts
+  Barlow (OFL), TeX Gyre Heros (GUST Font License), X11 bitmap fonts. Full licenses are in ui/fonts
+
+Software
+  Electron and Chromium (MIT, BSD and others, see LICENSES.chromium.html)
